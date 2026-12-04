@@ -1,0 +1,17 @@
+{
+  "name": "LUNIX Game — Portal Edukasi Interaktif",
+  "short_name": "LUNIX Game",
+  "description": "Portal game edukasi interaktif (SQL, Matematika, dan lainnya) — 100% offline dengan penyimpanan lokal IndexedDB.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0C1424",
+  "theme_color": "#E5A93C",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
